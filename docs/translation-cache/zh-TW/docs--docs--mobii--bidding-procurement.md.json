@@ -1,0 +1,10 @@
+{
+  "sourcePath": "docs/docs/mobii/bidding-procurement.md",
+  "sourceHash": "1759bda5300cbc8f27320d5d1d253788a7716c0d217118da6cb3058344334df8",
+  "locale": "zh-TW",
+  "content": "---\nsidebar_position: 5\ntitle: 競價批採\ndescription: 稀缺配額場景下的密封意向競價流程。\n---\n\n# 競價批採\n\n面向「貨少客多」：賣方配額、密封意向、人工審核與預付門禁，而不是單純抬價拍賣。\n\n## 端到端\n\n1. 採購組織准入並登入前台  \n2. 營運發佈活動（貨品/配額/規則/意向範本/截止與可見客戶）  \n3. 買家下載意向書、上傳附件、提交密封回執  \n4. 截止後：營運審核 → 銷售確認（+ 可選法務）→ 中選/落選  \n5. 財務確認預付匹配 → 轉真實訂單（保留交易編號）  \n6. 出貨清單通過後出貨；駁回/逾期/落選釋放配額與庫存  \n\n細則與狀態機見 `pro_doc/PRO.md` 與 `bidding` 模組。\n",
+  "meta": {
+    "provider": "manual",
+    "updatedAt": "2026-12-04T06:51:37.795Z"
+  }
+}

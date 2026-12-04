@@ -1292,3 +1292,29 @@ feat-26-11-26 23:43:01 [74.1~74.4]：首页竞价统计与精选卡接homepage-s
 汇总：无商品永久 flag；closed_for_bids/allocated 自动恢复普采。发版需重建 contracts + bidding + carts + storefront。
 
 feat-26-11-27 01:03:08 [75.1~75.4]：竞价published占用禁加购；首页竞价/普采分区
+
+### 76. MobiiBond L2.5 基座抽取（仓库外）
+
+- [x] 76.1 rsync 可启动 monorepo 至 `/home/eden/github/mobiibond`（排除 node_modules/.git/dist）
+- [x] 76.2 写入 `MOBIIBOND.md`：Docker 启动、首包 A、二期 B-lite、支付可关
+- [x] 76.3 写入 `docs/mobiibond/L25-MODULE-PLAN.md`（P0/P1/关闭清单）+ LocalBond 分析归档
+- [x] 76.4 归档本会话 chatlog 至 mobiibond（并镜像到本仓 chatlog）
+- [x] 76.5 `package.json` name→mobiibond；README/AGENTS 指针；`git init -b main`
+- [x] 76.6 本 §99
+
+汇总：按确认方案交付仓库外 MobiiBond 初始架构（L2.5 + AI 工作流完整拷贝）。首包单 admin 角色区分大B/小b；完整 module 树暂保留以保证可 setup，启用集以 L25 文档为准。未在 mobiibond 执行 pnpm install/setup（需本机自行跑）。本仓仅增 chatlog 镜像与本条 §99。
+
+feat-26-11-30 20:07:12 [76.1~76.6]：抽取 MobiiBond L2.5 基座至 ~/github/mobiibond
+
+### 77. Admin 登录手册链接 → admin.mobiib2b.com/doc/ + Mobii 深菜单三语
+
+- [x] 77.1 `ADMIN_ACCOUNT_HELP_URL` 改为 `https://admin.mobiib2b.com/doc/getting-started/#creating-an-administrator`；Login 单测同步
+- [x] 77.2 docs：`url`/`baseUrl=/doc/`；locales `en`/`zh-CN`/`zh-TW`（pl 不进切换）；品牌与页脚改 Mobii
+- [x] 77.3 侧栏深菜单 `docs/docs/mobii/*`（总览/架构/角色/能力/竞价/运维/与 Endora）；getting-started 创建管理员节对齐本部署
+- [x] 77.4 zh-CN/zh-TW 手册正文 + translation-cache；非 Mobii 页入 `translation-skip`；`check:docs-translations` 通过
+- [x] 77.5 `deploy/nginx.example.conf` `/doc/` 注释模板 + `pro_doc/admin-doc-path-publish.md`
+- [x] 77.6 本 §99
+
+汇总：登录页不再跳开源 `docs.commerce.endora.software`。手册同域路径 `/doc/`；产品深菜单三语齐；内核模块英文页暂 skip 待后续补译。生产需按 publish 手册配置 nginx 并 build/发布 docs 静态资源后链接才真正可达。
+
+feat-26-12-03 22:51:47 [77.1~77.6]：Admin 手册改挂 /doc/ 并新增 Mobii 三语深菜单

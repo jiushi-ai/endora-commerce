@@ -24,18 +24,16 @@ const codeTheme = {
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Endora Commerce',
-  tagline: 'Architecture and usage documentation for the B2B commerce platform',
+  title: 'Mobii Bidding Platform',
+  tagline:
+    'Documentation for Mobii_Bidding_Platform_by_Endora — bidding procurement on the Endora Commerce kernel',
   favicon: 'img/favicon.svg',
 
-  // The public origin is a **literal** (FR-001, research R1). `url` is the single input
-  // Docusaurus derives four artefacts from — the canonical link, `og:url`, the `hreflang`
-  // alternates and both sitemaps — so an environment variable with a `localhost` default
-  // would reintroduce the silent failure this feature exists to end, and a defaultless one
-  // would break every local build (`build` does not load `docs/.env`). `docusaurus start`
-  // ignores `url`, so local development is unaffected and `docs/.env` keeps `PORT` alone.
-  url: 'https://docs.commerce.endora.software',
-  baseUrl: '/',
+  // Published under the Admin host path `/doc/` (not the upstream Endora docs origin).
+  // `url` + `baseUrl` must match production: https://admin.mobiib2b.com/doc/
+  // Local `docusaurus start` still works; open pages under the `/doc/` prefix.
+  url: 'https://admin.mobiib2b.com',
+  baseUrl: '/doc/',
 
   // Frozen at first publication (FR-006, FR-042, research R2): the URL served, the URL
   // declared canonical and the URL listed in the sitemap are one string, and nginx's index
@@ -50,9 +48,9 @@ const config = {
     defaultLocale: localesConfig.defaultLocale,
     locales: localesConfig.locales,
     localeConfigs: {
-      pl: {
-        label: 'Polski',
-      },
+      en: { label: 'English' },
+      'zh-CN': { label: '简体中文' },
+      'zh-TW': { label: '繁體中文' },
     },
   },
 
@@ -100,22 +98,15 @@ const config = {
       // `import('@easyops-cn/docusaurus-search-local')` does not resolve under `@ts-check`.
       {
         // `hashed: true` hashes the **query string**, not the filename: the two indexes
-        // are emitted at the stable paths `search-index.json` and `pl/search-index.json`
-        // and requested as `search-index.json?_=<hash>` (measured on the Phase 4 build,
-        // 2026-09-23). The flag stays — the query string is what stops a reader reusing a
-        // previous build's index — but it puts nothing under `/assets/`, so the immutable
-        // cache rule there does not reach them. `deploy/nginx.docs.example.conf` gives them
-        // their own revalidating rule and records why.
+        // Indexes land at stable paths under `baseUrl` (e.g. `/doc/search-index.json`
+        // and `/doc/zh-CN/search-index.json`) with a cache-busting query string.
         hashed: true,
-        // The classic preset serves docs at the site root, not under /docs.
+        // The classic preset serves docs at the site root of `baseUrl`, not under /docs.
         docsRouteBasePath: '/',
         indexDocs: true,
         indexBlog: false,
-        // Verified at integration rather than assumed: `lunr-languages@1.22.0` does
-        // ship `lunr.pl` (Snowball stemmer, trimmer and stop-word list), so Polish is
-        // stemmed rather than tokenised with the English pipeline. With two languages
-        // the plugin loads `lunr.multi` and builds one multi-language index per locale.
-        language: ['en', 'pl'],
+        // Docs UI languages: en / zh-CN / zh-TW (pl is not offered on this site).
+        language: ['en', 'zh'],
       },
     ],
   ],
@@ -124,7 +115,7 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       navbar: {
-        title: 'Endora Commerce',
+        title: 'Mobii Docs',
         // The mark is drawn on its own white tile, as on commerce.endora.software, where it
         // sits on the ink bar. The navbar is that same ink bar in both colour modes
         // (`style: 'dark'` plus `src/css/custom.css`), so one file serves both and no
@@ -157,11 +148,16 @@ const config = {
         // grants nothing. No published surface describes this site as internal.
         links: [
           {
-            label: 'commerce.endora.software',
-            href: 'https://commerce.endora.software',
+            label: 'admin.mobiib2b.com',
+            href: 'https://admin.mobiib2b.com',
+          },
+          {
+            label: 'Storefront',
+            href: 'https://www.mobiib2b.com',
           },
         ],
-        copyright: '© 2026 Endora Commerce — documentation published under the MIT licence.',
+        copyright:
+          '© 2026 Mobii_Bidding_Platform_by_Endora — documentation for operators and builders.',
       },
     }),
 };

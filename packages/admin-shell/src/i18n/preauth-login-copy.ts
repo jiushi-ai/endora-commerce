@@ -46,7 +46,7 @@ export const loginCopy = {
  * instance may build no documentation site at all (`--without docs`).
  */
 export const ADMIN_ACCOUNT_HELP_URL =
-  'https://docs.commerce.endora.software/getting-started#creating-an-administrator';
+  'https://admin.mobiib2b.com/doc/getting-started/#creating-an-administrator';
 
 export const appBootstrapCopy = {
   loading: 'Loading...',

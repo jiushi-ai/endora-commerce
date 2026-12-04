@@ -1,5 +1,5 @@
 {
   "defaultLocale": "en",
-  "locales": ["en", "pl"],
-  "translateLocales": ["pl"]
+  "locales": ["en", "zh-CN", "zh-TW"],
+  "translateLocales": ["zh-CN", "zh-TW"]
 }

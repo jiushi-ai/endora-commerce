@@ -5,18 +5,30 @@ slug: /
 
 # B2B Platform — Introduction
 
-Welcome. This site documents the **B2B Platform** — a Supplier-operated commerce product that supports both **Quote Request (RFQ)** and **direct-purchase** workflows on a single codebase, with Customer Organizations, multi-user Roles, Credit Limit settlement, a permissioned Admin Panel, and an open API + webhook layer for third-party ERP / PIM / WMS / CRM integrations.
+:::info Mobii_Bidding_Platform_by_Endora
+This documentation site is published for **Mobii Bidding Platform** at
+[https://admin.mobiib2b.com/doc/](https://admin.mobiib2b.com/doc/). Start with the sidebar section
+**[Mobii Bidding Platform](./mobii/overview.md)** for product architecture, roles, bidding
+procurement and operator guides. Language switcher: **English / 简体中文 / 繁體中文**.
+:::
+
+Welcome. Beyond the Mobii product guides, this site still documents the underlying **Endora Commerce
+kernel** — a Supplier-operated commerce product that supports both **Quote Request (RFQ)** and
+**direct-purchase** workflows on a single codebase, with Customer Organizations, multi-user Roles,
+Credit Limit settlement, a permissioned Admin Panel, and an open API + webhook layer for third-party
+ERP / PIM / WMS / CRM integrations.
 
 ## Start here
 
-1. [Getting started](./getting-started.md) — one command installs an instance on your machine: an
+1. [Mobii platform overview](./mobii/overview.md) — product positioning for this deployment.
+2. [Getting started](./getting-started.md) — one command installs an instance on your machine: an
    API, an admin panel and a storefront. What it asks, what you get and where to sign in.
-2. [Standing the components up separately](./getting-started.md#one-component-per-machine) — the
+3. [Standing the components up separately](./getting-started.md#one-component-per-machine) — the
    API, the admin and the storefront on machines of their own, under a name each or on one host
    with paths.
-3. [Create your first Module](./create-your-first-module.md) — a 20-minute tutorial that extends
+4. [Create your first Module](./create-your-first-module.md) — a 20-minute tutorial that extends
    the instance with a module of your own.
-4. [First production deployment checklist](./deployment/first-deployment-checklist.md) — before
+5. [First production deployment checklist](./deployment/first-deployment-checklist.md) — before
    the instance takes real orders.
 
 ## Who this is for

@@ -402,13 +402,18 @@ and keeps their data; `pnpm run dev:services` starts them again.
 The installer creates the administrator you sign in as. Every other account — a colleague's, or a
 replacement for a lost one — is created from the command line, and the admin's sign-in screen links
 here for that reason. The command is the same everywhere; how you reach it depends on where the
-platform runs:
+platform runs.
+
+**Mobii_Bidding_Platform_by_Endora (this deployment):** production Admin is
+[https://admin.mobiib2b.com](https://admin.mobiib2b.com). Documentation for this platform is served
+under the same host at [`/doc/`](https://admin.mobiib2b.com/doc/). Prefer asking your platform
+operator for an account; use the CLI only when you operate the host.
 
 | Where | Command |
 | --- | --- |
 | An instance, on your machine (from its root) | `pnpm run admin:create -- --email=… --password=… --first-name=… --last-name=…` |
-| A production image | `node dist/cli.js admin_users create --email=… --password=… --first-name=… --last-name=…`, run in the backend container — see [D1 of the first deployment checklist](./deployment/first-deployment-checklist.md#d1-create-the-bootstrap-administrator-then-narrow-it) |
-| A checkout of the Endora Commerce repository | `pnpm --filter backend run admin:create -- --email=… --password=… --first-name=… --last-name=…` |
+| A production image / ECS backend container | `node dist/cli.js admin_users create --email=… --password=… --first-name=… --last-name=…` — see [D1 of the first deployment checklist](./deployment/first-deployment-checklist.md#d1-create-the-bootstrap-administrator-then-narrow-it) |
+| A checkout of this repository | `pnpm --filter backend run admin:create -- --email=… --password=… --first-name=… --last-name=…` |
 
 `--password-stdin` in place of `--password=…` reads the password from standard input, which keeps
 it out of the process list, the package manager's echo of the script and your shell history — the
@@ -419,6 +424,8 @@ a role that already exists; the role itself is created on the first run. Running
 for an e-mail that already exists resets that account's password, name and role, which is also how
 a lost password is recovered. If you have no shell on the machine the platform runs on, ask whoever
 operates it to create the account for you.
+
+See also: [Mobii — Operations & Admin](./mobii/operations-and-admin.md).
 
 ## The storefront
 

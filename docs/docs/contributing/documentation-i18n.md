@@ -6,11 +6,18 @@ sidebar_label: Documentation i18n
 
 # Documentation site i18n
 
-The Docusaurus site under `docs/` ships **English and Polish** user-facing prose.
-Repository working language for code, specs and commit messages stays English.
-Polish documentation is **authored manually** in
-the same merge request as the English edit — there is no machine-translation
-step in CI or production builds.
+The Docusaurus site under `docs/` ships **English, Simplified Chinese (`zh-CN`) and
+Traditional Chinese (`zh-TW`)** in the language switcher for the Mobii deployment
+(`https://admin.mobiib2b.com/doc/`). Polish (`pl`) materialisations may still exist
+on disk from upstream but are **not** listed in `docs/locales.config.json` locales
+for this site. Repository working language for code, specs and commit messages stays
+English. Translated documentation is **authored manually** in the same merge request
+as the English edit — there is no machine-translation step in CI or production builds.
+
+For this deployment, `translateLocales` is `zh-CN` and `zh-TW`. Pages listed in
+`docs/translation-skip.json` are exempt from the translation check (kernel module
+reference pages remain English-only until translated); **Mobii** pages under
+`docs/docs/mobii/` are fully translated.
 
 This page is the workflow for **docs-site** translations. Admin UI string bundles
 (each module's own `i18n/` directory, at its package root) are a separate system — see
@@ -21,7 +28,7 @@ This page is the workflow for **docs-site** translations. Admin UI string bundle
 `pnpm --filter backend run check:docs-translations` enumerates every
 English source and expects a pinned cache entry plus a materialised markdown
 file for each locale in `docs/locales.config.json` → `translateLocales`
-(v1: `pl` only):
+(Mobii deployment: `zh-CN` and `zh-TW`):
 
 | Layer | English source | Cache `sourcePath` key |
 | --- | --- | --- |

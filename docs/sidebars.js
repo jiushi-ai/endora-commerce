@@ -8,6 +8,21 @@ function categoryLabel(slug, message) {
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 const sidebars = {
   main: [
+    {
+      type: 'category',
+      key: 'mobii-platform',
+      label: categoryLabel('mobii-platform', 'Mobii Bidding Platform'),
+      link: { type: 'doc', id: 'mobii/overview' },
+      items: [
+        'mobii/overview',
+        'mobii/architecture',
+        'mobii/roles-and-surfaces',
+        'mobii/capabilities',
+        'mobii/bidding-procurement',
+        'mobii/operations-and-admin',
+        'mobii/relation-to-endora',
+      ],
+    },
     'intro',
     'getting-started',
     'create-your-first-module',

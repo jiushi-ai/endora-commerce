@@ -1,0 +1,10 @@
+{
+  "sourcePath": "docs/docs/mobii/operations-and-admin.md",
+  "sourceHash": "700c9d7b49455f17594e6e8c616f1cf3edd5c687992fd3b0f54de0485904c96a",
+  "locale": "zh-TW",
+  "content": "---\nsidebar_position: 6\ntitle: 維運與 Admin\ndescription: 帳號、模組、文件 URL 與生產主機。\n---\n\n# 維運與 Admin\n\n## 登入\n\n生產 Admin：https://admin.mobiib2b.com  \n\n無帳號時請聯繫平台管理員；有主機權限時可用 CLI 建立，見 [建立管理員](../getting-started.md#creating-an-administrator)。登入頁頁腳指向 **本站** `/doc/`，不再指向開源 Endora 文件網域。\n\n## 模組開關\n\nAdmin → 平台模組中關閉暫不使用的能力。關閉可逆、不刪資料。\n\n## 文件發佈\n\n1. `pnpm --filter docs run build`  \n2. 將靜態產物發佈到 VPS 文件目錄  \n3. 主機 nginx 在 `admin.mobiib2b.com` 上用 **`location /doc/`** 提供該目錄，且須排在 SPA `location /` 之前（見 `deploy/nginx.example.conf`）\n\n## 語系\n\n- 產品 Admin UI：en / zh-CN / zh-TW / pl  \n- 本文件切換：en / zh-CN / zh-TW  \n",
+  "meta": {
+    "provider": "manual",
+    "updatedAt": "2026-12-04T06:51:37.796Z"
+  }
+}

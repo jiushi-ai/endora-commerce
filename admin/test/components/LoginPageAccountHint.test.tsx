@@ -27,7 +27,7 @@ describe('LoginPage account hint', () => {
     render(<LoginPage />);
     const link = screen.getByRole('link', { name: /getting started/i });
     expect(link.getAttribute('href')).toBe(
-      'https://docs.commerce.endora.software/getting-started#creating-an-administrator',
+      'https://admin.mobiib2b.com/doc/getting-started/#creating-an-administrator',
     );
     expect(screen.getByText(/ask your platform administrator/i)).toBeTruthy();
   });
