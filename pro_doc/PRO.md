@@ -1318,3 +1318,12 @@ feat-26-11-30 20:07:12 [76.1~76.6]：抽取 MobiiBond L2.5 基座至 ~/github/mo
 汇总：登录页不再跳开源 `docs.commerce.endora.software`。手册同域路径 `/doc/`；产品深菜单三语齐；内核模块英文页暂 skip 待后续补译。生产需按 publish 手册配置 nginx 并 build/发布 docs 静态资源后链接才真正可达。
 
 feat-26-12-03 22:51:47 [77.1~77.6]：Admin 手册改挂 /doc/ 并新增 Mobii 三语深菜单
+
+### 78. Docs 生产侧栏仅 Mobii + 去 Endora 品牌
+
+- [x] 78.1 sidebars 仅保留 Mobii；删除 relation-to-endora（含 zh 译文与 cache）
+- [x] 78.2 去 Endora 品牌文案（en/zh mobii 页 + config title/tagline/footer + intro）
+- [x] 78.3 更新 translation-cache / zh chrome；check:docs-translations 0 findings；pnpm --filter docs run build 通过
+
+汇总：生产 /doc/ 侧栏只展示 Mobii 竞价批采指南；overview 为站点根 slug；切换 zh-CN/zh-TW 不再混入 Endora 模块树英/波文案；对外文案与 footer 去 Endora。本地 build 已生成 docs/build（en/zh-CN/zh-TW）。需人工 Windows scp 发布到 ECS current。
+feat-26-12-04 17:58:16 [78.1~78.3]：Docs 侧栏仅 Mobii 并去除 Endora 生产品牌文案

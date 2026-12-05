@@ -1,8 +1,4 @@
 {
-  "title": {
-    "message": "Mobii 文件"
-  },
-  "item.label.Docs": {
-    "message": "文件"
-  }
+  "title": { "message": "Mobii 文件" },
+  "item.label.Docs": { "message": "文件" }
 }

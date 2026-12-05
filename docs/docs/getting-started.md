@@ -404,7 +404,7 @@ replacement for a lost one — is created from the command line, and the admin's
 here for that reason. The command is the same everywhere; how you reach it depends on where the
 platform runs.
 
-**Mobii_Bidding_Platform_by_Endora (this deployment):** production Admin is
+**Mobii Bidding Platform (this deployment):** production Admin is
 [https://admin.mobiib2b.com](https://admin.mobiib2b.com). Documentation for this platform is served
 under the same host at [`/doc/`](https://admin.mobiib2b.com/doc/). Prefer asking your platform
 operator for an account; use the CLI only when you operate the host.

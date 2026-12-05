@@ -1,10 +1,10 @@
 {
   "sourcePath": "docs/docs/mobii/operations-and-admin.md",
-  "sourceHash": "4486895c232533b7815fe5b6e3b8b1b3ca3cb306cab93cab6ce470a3270aef66",
+  "sourceHash": "0410c7848557a951ecba048ecf6e4c8d345f0f292ebf5ab78f2028e425096fb6",
   "locale": "zh-TW",
-  "content": "---\nsidebar_position: 6\ntitle: 維運與 Admin\ndescription: 帳號、模組、文件 URL 與生產主機。\n---\n\n# 維運與 Admin\n\n## 登入\n\n生產 Admin：https://admin.mobiib2b.com  \n\n無帳號時請聯繫平台管理員；有主機權限時可用 CLI 建立，見 [建立管理員](/getting-started#creating-an-administrator)。登入頁頁腳指向 **本站** `/doc/`，不再指向開源 Endora 文件網域。\n\n## 模組開關\n\nAdmin → 平台模組中關閉暫不使用的能力。關閉可逆、不刪資料。\n\n## 文件發佈\n\n1. `pnpm --filter docs run build`  \n2. 將靜態產物發佈到 VPS 文件目錄  \n3. 主機 nginx 在 `admin.mobiib2b.com` 上用 **`location /doc/`** 提供該目錄，且須排在 SPA `location /` 之前（見 `deploy/nginx.example.conf`）\n\n## 語系\n\n- 產品 Admin UI：en / zh-CN / zh-TW / pl  \n- 本文件切換：en / zh-CN / zh-TW  \n",
+  "content": "---\nsidebar_position: 6\ntitle: 維運與 Admin\ndescription: 帳號、模組、文件 URL 與生產主機。\n---\n\n# 維運與 Admin\n\n## 登入\n\n生產 Admin：https://admin.mobiib2b.com  \n\n無帳號時請聯繫平台管理員；有主機權限時可用 CLI 建立，見 [建立管理員](/getting-started#creating-an-administrator)。登入頁頁腳指向 **本站** `/doc/`。\n\n## 模組開關\n\nAdmin → 平台模組中關閉暫不使用的能力。關閉可逆、不刪資料。\n\n## 文件發佈\n\n1. `pnpm --filter docs run build`  \n2. 將靜態產物發佈到 VPS 文件目錄  \n3. 主機 nginx 在 `admin.mobiib2b.com` 上用 **`location /doc/`** 提供該目錄（須在 SPA `location /` 之前）  \n\n細則見 `pro_doc/admin-doc-path-publish.md` 與 `chatlog/2026-12-04-chat1-Admin手册doc上线/`。\n\n## 語系\n\n- 產品 Admin UI：en / zh-CN / zh-TW / pl  \n- 本文件切換：en / zh-CN / zh-TW  \n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-05T00:58:34.903Z"
+    "updatedAt": "2026-12-05T01:53:31.566Z"
   }
 }

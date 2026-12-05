@@ -25,11 +25,10 @@ const codeTheme = {
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Mobii Bidding Platform',
-  tagline:
-    'Documentation for Mobii_Bidding_Platform_by_Endora — bidding procurement on the Endora Commerce kernel',
+  tagline: 'Operator documentation for Mobii Bidding Platform (竞价批采)',
   favicon: 'img/favicon.svg',
 
-  // Published under the Admin host path `/doc/` (not the upstream Endora docs origin).
+  // Published under the Admin host path `/doc/`.
   // `url` + `baseUrl` must match production: https://admin.mobiib2b.com/doc/
   // Local `docusaurus start` still works; open pages under the `/doc/` prefix.
   url: 'https://admin.mobiib2b.com',
@@ -121,7 +120,7 @@ const config = {
         // (`style: 'dark'` plus `src/css/custom.css`), so one file serves both and no
         // `srcDark` variant is needed. `alt` is deliberately absent: with a navbar title
         // beside it the theme renders `alt=""`, which keeps a screen reader from announcing
-        // "Endora Commerce" twice in one link — and declares no `logo.alt` message to translate.
+        // the product name twice in one link — and declares no `logo.alt` message to translate.
         logo: {
           src: 'img/logo.svg',
           width: 32,
@@ -156,8 +155,7 @@ const config = {
             href: 'https://www.mobiib2b.com',
           },
         ],
-        copyright:
-          '© 2026 Mobii_Bidding_Platform_by_Endora — documentation for operators and builders.',
+        copyright: '© 2026 Mobii Bidding Platform — documentation for operators and builders.',
       },
     }),
 };

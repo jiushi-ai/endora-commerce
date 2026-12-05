@@ -1,12 +1,12 @@
 ---
 sidebar_position: 2
 title: 架构
-description: 内核、模块、租户，以及 Mobii 如何坐落在 Endora 之上。
+description: 应用、模块、租户，以及 Mobii 平台如何组合。
 ---
 
 # 架构
 
-Mobii 竞价批采平台保留 Endora **模块化商务内核**，并在其上叠加产品语义（竞价批采、运营角色、品牌入口）。
+Mobii 竞价批采平台采用 **模块化商务内核**：上层应用、中层平台服务、下层业务 **模块**。
 
 ## 分层
 
@@ -14,8 +14,8 @@ Mobii 竞价批采平台保留 Endora **模块化商务内核**，并在其上�
 | --- | --- |
 | **Apps** | backend / admin / storefront / docs |
 | **Platform** | 组合、EventBus、Command Bus、租户、模块生命周期 |
-| **Contracts** | Zod API 契约 |
-| **Modules** | packages/modules/* 业务能力包 |
+| **Contracts** | 共享 API 契约（Zod） |
+| **Modules** | 业务能力包（认证、组织、竞价、目录等） |
 
 跨模块调用只能走导出服务或 EventBus。Admin 写操作走 Command Bus，审计一致。
 
@@ -25,8 +25,8 @@ Mobii 竞价批采平台保留 Endora **模块化商务内核**，并在其上�
 
 ## 模块启停
 
-「部署可用」×「运营启用」。关闭的模块对 API / Admin / Storefront 形同未安装。优先在后台关闭未使用的电商模块，物理删除另开批次。
+「部署可用」×「运营启用」。关闭的模块对 API / Admin / Storefront 形同未安装。优先在后台关闭未使用的模块。
 
 ## 文档托管
 
-本站 Docusaurus 发布于 **https://admin.mobiib2b.com/doc/**（`baseUrl: /doc/`）。不再使用开源 `docs.commerce.endora.software` 作为 Admin 帮助链接目标。
+本站发布于 **https://admin.mobiib2b.com/doc/**。语系切换：English / 简体中文 / 繁體中文。

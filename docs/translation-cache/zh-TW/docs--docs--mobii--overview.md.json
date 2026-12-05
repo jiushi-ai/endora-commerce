@@ -1,10 +1,10 @@
 {
   "sourcePath": "docs/docs/mobii/overview.md",
-  "sourceHash": "c0c76000dc377d182988ba30759dbc6c7ced11deec799364b10510954d5d2b77",
+  "sourceHash": "438473c617919d6ff85864746dd12a8b96b8d1d8c9196c4739c61d3896a7db60",
   "locale": "zh-TW",
-  "content": "---\nsidebar_position: 1\ntitle: 平台總覽\ndescription: Mobii_Bidding_Platform_by_Endora — 產品是什麼、服務誰。\n---\n\n# 平台總覽\n\n**Mobii_Bidding_Platform_by_Endora**（簡稱 **Mobii 競價批採平台**）基於 Endora Commerce 核心建置。同一套系統服務 B2B / B2C，並支援三條並行成交路徑：\n\n- **直購**：標價目錄 → 購物車 → 結帳 → 訂單\n- **詢價 RFQ**：報價請求 → 銷售報價 → 接受 → 訂單\n- **競價批採**：密封意向 → 多角色審核 → 配額分配 → 預付確認 → 訂單\n\n客戶以 **組織（Organization）** 為邊界；營運使用權限化 **Admin**；買家使用 **Storefront**；整合走 **API / Webhook**。\n\n## 本部署生產入口\n\n| 端 | 角色 | URL |\n| --- | --- | --- |\n| Admin（大 B） | 平台營運 | https://admin.mobiib2b.com |\n| Storefront（小 b / 買家） | 採購組織 | https://www.mobiib2b.com |\n| 本文件 | 營運與研發 | https://admin.mobiib2b.com/doc/ |\n\n口令請勿寫入文件，經團隊安全管道保管與輪換。\n\n## 繼續閱讀\n\n1. [架構](/mobii/architecture)\n2. [角色與入口](/mobii/roles-and-surfaces)\n3. [能力全景](/mobii/capabilities)\n4. [競價批採](/mobii/bidding-procurement)\n5. [維運與 Admin](/mobii/operations-and-admin)\n6. [與 Endora 的關係](/mobii/relation-to-endora)\n",
+  "content": "---\nsidebar_position: 1\nslug: /\ntitle: 平台總覽\ndescription: Mobii 競價批採平台 — 產品是什麼、服務誰。\n---\n\n# 平台總覽\n\n**Mobii 競價批採平台**（英文：**Mobii Bidding Platform**）面向營運方，在同一套系統中服務 B2B / B2C，並支援三條並行成交路徑：\n\n- **直購**：標價目錄 → 購物車 → 結帳 → 訂單\n- **詢價 RFQ**：報價請求 → 銷售報價 → 接受 → 訂單\n- **競價批採**：密封意向 → 多角色審核 → 配額分配 → 預付確認 → 訂單\n\n客戶以 **組織（Organization）** 為邊界；營運使用權限化 **Admin**；買家使用 **Storefront**；整合走 **API / Webhook**。\n\n## 生產入口\n\n| 端 | 角色 | URL |\n| --- | --- | --- |\n| Admin | 平台營運 | https://admin.mobiib2b.com |\n| Storefront | 採購組織 | https://www.mobiib2b.com |\n| 本文件 | 營運與研發 | https://admin.mobiib2b.com/doc/ |\n\n口令請勿寫入文件，經團隊安全管道保管與輪換。\n\n## 繼續閱讀\n\n1. [架構](/mobii/architecture)\n2. [角色與入口](/mobii/roles-and-surfaces)\n3. [能力全景](/mobii/capabilities)\n4. [競價批採](/mobii/bidding-procurement)\n5. [維運與 Admin](/mobii/operations-and-admin)\n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-05T00:58:34.904Z"
+    "updatedAt": "2026-12-05T01:53:31.566Z"
   }
 }

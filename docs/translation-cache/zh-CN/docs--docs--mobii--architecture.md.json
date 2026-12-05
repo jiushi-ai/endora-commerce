@@ -1,10 +1,10 @@
 {
   "sourcePath": "docs/docs/mobii/architecture.md",
-  "sourceHash": "92531002b2913eb40e5129555ae6397fdc127731a1002b8ba51fbcd36b001aa1",
+  "sourceHash": "9ecc3a95fca0bc3ac547e406d283cb34fe201ec59471fc899f9183d784d3381b",
   "locale": "zh-CN",
-  "content": "---\nsidebar_position: 2\ntitle: 架构\ndescription: 内核、模块、租户，以及 Mobii 如何坐落在 Endora 之上。\n---\n\n# 架构\n\nMobii 竞价批采平台保留 Endora **模块化商务内核**，并在其上叠加产品语义（竞价批采、运营角色、品牌入口）。\n\n## 分层\n\n| 层 | 含义 |\n| --- | --- |\n| **Apps** | backend / admin / storefront / docs |\n| **Platform** | 组合、EventBus、Command Bus、租户、模块生命周期 |\n| **Contracts** | Zod API 契约 |\n| **Modules** | packages/modules/* 业务能力包 |\n\n跨模块调用只能走导出服务或 EventBus。Admin 写操作走 Command Bus，审计一致。\n\n## 租户\n\n**Organization** 是买家活动的租户边界。平台管理员可跨组织；受限角色按组织收窄。销售渠道继续约束前台内容与目录可见性。\n\n## 模块启停\n\n「部署可用」×「运营启用」。关闭的模块对 API / Admin / Storefront 形同未安装。优先在后台关闭未使用的电商模块，物理删除另开批次。\n\n## 文档托管\n\n本站 Docusaurus 发布于 **https://admin.mobiib2b.com/doc/**（`baseUrl: /doc/`）。不再使用开源 `docs.commerce.endora.software` 作为 Admin 帮助链接目标。\n",
+  "content": "---\nsidebar_position: 2\ntitle: 架构\ndescription: 应用、模块、租户，以及 Mobii 平台如何组合。\n---\n\n# 架构\n\nMobii 竞价批采平台采用 **模块化商务内核**：上层应用、中层平台服务、下层业务 **模块**。\n\n## 分层\n\n| 层 | 含义 |\n| --- | --- |\n| **Apps** | backend / admin / storefront / docs |\n| **Platform** | 组合、EventBus、Command Bus、租户、模块生命周期 |\n| **Contracts** | 共享 API 契约（Zod） |\n| **Modules** | 业务能力包（认证、组织、竞价、目录等） |\n\n跨模块调用只能走导出服务或 EventBus。Admin 写操作走 Command Bus，审计一致。\n\n## 租户\n\n**Organization** 是买家活动的租户边界。平台管理员可跨组织；受限角色按组织收窄。销售渠道继续约束前台内容与目录可见性。\n\n## 模块启停\n\n「部署可用」×「运营启用」。关闭的模块对 API / Admin / Storefront 形同未安装。优先在后台关闭未使用的模块。\n\n## 文档托管\n\n本站发布于 **https://admin.mobiib2b.com/doc/**。语系切换：English / 简体中文 / 繁體中文。\n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-05T00:58:34.848Z"
+    "updatedAt": "2026-12-05T01:53:31.563Z"
   }
 }

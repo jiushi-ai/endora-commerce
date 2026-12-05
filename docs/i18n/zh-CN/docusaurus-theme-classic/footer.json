@@ -1,11 +1,5 @@
 {
-  "link.item.label.admin.mobiib2b.com": {
-    "message": "admin.mobiib2b.com"
-  },
-  "link.item.label.Storefront": {
-    "message": "商城前台"
-  },
-  "copyright": {
-    "message": "© 2026 Mobii_Bidding_Platform_by_Endora — 面向运营与研发的产品文档。"
-  }
+  "link.item.label.admin.mobiib2b.com": { "message": "admin.mobiib2b.com" },
+  "link.item.label.Storefront": { "message": "商城前台" },
+  "copyright": { "message": "© 2026 Mobii 竞价批采平台 — 面向运营与研发的产品文档。" }
 }
