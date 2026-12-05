@@ -1,10 +1,10 @@
 {
   "sourcePath": "docs/docs/mobii/overview.md",
-  "sourceHash": "7d26c82b7ad958b3d5ad6636c9a53f66c2c9722a4a1cdd0e898b55ce48809cb5",
+  "sourceHash": "c0c76000dc377d182988ba30759dbc6c7ced11deec799364b10510954d5d2b77",
   "locale": "zh-CN",
-  "content": "---\nsidebar_position: 1\ntitle: 平台总览\ndescription: Mobii_Bidding_Platform_by_Endora — 产品是什么、服务谁。\n---\n\n# 平台总览\n\n**Mobii_Bidding_Platform_by_Endora**（简称 **Mobii 竞价批采平台**）基于 Endora Commerce 内核构建。同一套系统服务 B2B / B2C，并支持三条并行成交路径：\n\n- **直购**：标价目录 → 购物车 → 结账 → 订单\n- **询价 RFQ**：报价请求 → 销售报价 → 接受 → 订单\n- **竞价批采**：密封意向 → 多角色审核 → 配额分配 → 预付确认 → 订单\n\n客户以 **组织（Organization）** 为边界；运营使用权限化 **Admin**；买家使用 **Storefront**；集成走 **API / Webhook**。\n\n## 本部署生产入口\n\n| 端 | 角色 | URL |\n| --- | --- | --- |\n| Admin（大 B） | 平台运营 | https://admin.mobiib2b.com |\n| Storefront（小 b / 买家） | 采购组织 | https://www.mobiib2b.com |\n| 本文档 | 运营与研发 | https://admin.mobiib2b.com/doc/ |\n\n口令请勿写入文档，经团队安全渠道保管与轮换。\n\n## 继续阅读\n\n1. [架构](./architecture.md)\n2. [角色与入口](./roles-and-surfaces.md)\n3. [能力全景](./capabilities.md)\n4. [竞价批采](./bidding-procurement.md)\n5. [运维与 Admin](./operations-and-admin.md)\n6. [与 Endora 的关系](./relation-to-endora.md)\n",
+  "content": "---\nsidebar_position: 1\ntitle: 平台总览\ndescription: Mobii_Bidding_Platform_by_Endora — 产品是什么、服务谁。\n---\n\n# 平台总览\n\n**Mobii_Bidding_Platform_by_Endora**（简称 **Mobii 竞价批采平台**）基于 Endora Commerce 内核构建。同一套系统服务 B2B / B2C，并支持三条并行成交路径：\n\n- **直购**：标价目录 → 购物车 → 结账 → 订单\n- **询价 RFQ**：报价请求 → 销售报价 → 接受 → 订单\n- **竞价批采**：密封意向 → 多角色审核 → 配额分配 → 预付确认 → 订单\n\n客户以 **组织（Organization）** 为边界；运营使用权限化 **Admin**；买家使用 **Storefront**；集成走 **API / Webhook**。\n\n## 本部署生产入口\n\n| 端 | 角色 | URL |\n| --- | --- | --- |\n| Admin（大 B） | 平台运营 | https://admin.mobiib2b.com |\n| Storefront（小 b / 买家） | 采购组织 | https://www.mobiib2b.com |\n| 本文档 | 运营与研发 | https://admin.mobiib2b.com/doc/ |\n\n口令请勿写入文档，经团队安全渠道保管与轮换。\n\n## 继续阅读\n\n1. [架构](/mobii/architecture)\n2. [角色与入口](/mobii/roles-and-surfaces)\n3. [能力全景](/mobii/capabilities)\n4. [竞价批采](/mobii/bidding-procurement)\n5. [运维与 Admin](/mobii/operations-and-admin)\n6. [与 Endora 的关系](/mobii/relation-to-endora)\n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-04T06:51:37.797Z"
+    "updatedAt": "2026-12-05T00:58:34.903Z"
   }
 }

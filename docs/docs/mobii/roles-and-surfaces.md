@@ -26,5 +26,5 @@ Today **one Admin app** serves platform and confined operators (role model **A**
 ## Creating access
 
 - New Admin users: ask a platform administrator, or use the CLI described in
-  [Creating an administrator](../getting-started.md#creating-an-administrator).
+  [Creating an administrator](/getting-started#creating-an-administrator).
 - Buyer users: organization invite / registration flows on the Storefront.

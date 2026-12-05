@@ -22,4 +22,4 @@ description: 大 B 營運、小 b 採購組織，以及三端產品入口。
 2. **Storefront** — SSR 商城；帳戶中心；競價中心  
 3. **API** — REST + OpenAPI；API Key；Webhook  
 
-帳號建立見 [建立管理員](../getting-started.md#creating-an-administrator)。
+帳號建立見 [建立管理員](/getting-started#creating-an-administrator)。

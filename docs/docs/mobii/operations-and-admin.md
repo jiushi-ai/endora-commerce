@@ -11,7 +11,7 @@ description: Day-2 operations — accounts, modules, docs URL, production hosts.
 Production Admin: [https://admin.mobiib2b.com](https://admin.mobiib2b.com).
 
 If you have no account yet, ask a platform administrator. Operators with shell access can create
-accounts via CLI — see [Creating an administrator](../getting-started.md#creating-an-administrator).
+accounts via CLI — see [Creating an administrator](/getting-started#creating-an-administrator).
 The Admin login footer links to that section on **this** documentation site
 (`https://admin.mobiib2b.com/doc/…`), not the upstream Endora docs host.
 

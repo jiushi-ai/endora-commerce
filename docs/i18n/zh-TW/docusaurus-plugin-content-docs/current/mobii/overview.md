@@ -26,9 +26,9 @@ description: Mobii_Bidding_Platform_by_Endora — 產品是什麼、服務誰。
 
 ## 繼續閱讀
 
-1. [架構](./architecture.md)
-2. [角色與入口](./roles-and-surfaces.md)
-3. [能力全景](./capabilities.md)
-4. [競價批採](./bidding-procurement.md)
-5. [維運與 Admin](./operations-and-admin.md)
-6. [與 Endora 的關係](./relation-to-endora.md)
+1. [架構](/mobii/architecture)
+2. [角色與入口](/mobii/roles-and-surfaces)
+3. [能力全景](/mobii/capabilities)
+4. [競價批採](/mobii/bidding-procurement)
+5. [維運與 Admin](/mobii/operations-and-admin)
+6. [與 Endora 的關係](/mobii/relation-to-endora)

@@ -31,9 +31,9 @@ rotate credentials through the team’s secure channel.
 
 ## Read next
 
-1. [Architecture](./architecture.md) — kernel, modules, tenancy
-2. [Roles & surfaces](./roles-and-surfaces.md) — 大 B / 小 b / operators
-3. [Capabilities](./capabilities.md) — business domains
-4. [Bidding procurement](./bidding-procurement.md) — sealed-bid flow
-5. [Operations & Admin](./operations-and-admin.md) — accounts, modules, day-2
-6. [Relation to Endora](./relation-to-endora.md) — what we inherit vs customise
+1. [Architecture](/mobii/architecture) — kernel, modules, tenancy
+2. [Roles & surfaces](/mobii/roles-and-surfaces) — 大 B / 小 b / operators
+3. [Capabilities](/mobii/capabilities) — business domains
+4. [Bidding procurement](/mobii/bidding-procurement) — sealed-bid flow
+5. [Operations & Admin](/mobii/operations-and-admin) — accounts, modules, day-2
+6. [Relation to Endora](/mobii/relation-to-endora) — what we inherit vs customise

@@ -10,7 +10,7 @@ description: 帳號、模組、文件 URL 與生產主機。
 
 生產 Admin：https://admin.mobiib2b.com  
 
-無帳號時請聯繫平台管理員；有主機權限時可用 CLI 建立，見 [建立管理員](../getting-started.md#creating-an-administrator)。登入頁頁腳指向 **本站** `/doc/`，不再指向開源 Endora 文件網域。
+無帳號時請聯繫平台管理員；有主機權限時可用 CLI 建立，見 [建立管理員](/getting-started#creating-an-administrator)。登入頁頁腳指向 **本站** `/doc/`，不再指向開源 Endora 文件網域。
 
 ## 模組開關
 

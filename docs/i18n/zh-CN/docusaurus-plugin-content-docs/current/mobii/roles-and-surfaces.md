@@ -22,4 +22,4 @@ description: 大 B 运营、小 b 采购组织，以及三端产品入口。
 2. **Storefront** — SSR 商城；账户中心；竞价中心  
 3. **API** — REST + OpenAPI；API Key；Webhook  
 
-账号创建见 [创建管理员](../getting-started.md#creating-an-administrator)。
+账号创建见 [创建管理员](/getting-started#creating-an-administrator)。

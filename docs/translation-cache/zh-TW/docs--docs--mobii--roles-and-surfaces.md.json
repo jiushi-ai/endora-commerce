@@ -1,10 +1,10 @@
 {
   "sourcePath": "docs/docs/mobii/roles-and-surfaces.md",
-  "sourceHash": "6291923858ce292983e4cf9832d4a58642c26831f4557a5b5b4ebae10ee35dc2",
+  "sourceHash": "e305a233c3312ce8d2b932a5b254275571f77d5161c162755fc6736a5c7ca8eb",
   "locale": "zh-TW",
-  "content": "---\nsidebar_position: 3\ntitle: 角色與入口\ndescription: 大 B 營運、小 b 採購組織，以及三端產品入口。\n---\n\n# 角色與入口\n\n## 業務角色\n\n| 角色 | 含義 | 主入口 |\n| --- | --- | --- |\n| **大 B（平台）** | Mobii 營運：目錄、價格、競價活動、審核、履約、權限 | Admin |\n| **小 b（採購組織）** | 客戶組織：商城、詢價、競價回執、訂單、成員 | Storefront |\n| **Admin 內職責角色** | 銷售 / 財務 / 售後等收窄權限 | Admin（角色） |\n\n目前為 **單一 Admin + 角色模型 A**。二期可 B-lite 拆第二管理前端，仍共用一套 API / 資料庫。\n\n## 產品入口\n\n1. **Admin** — 權限後台；命令面板；模組開關  \n2. **Storefront** — SSR 商城；帳戶中心；競價中心  \n3. **API** — REST + OpenAPI；API Key；Webhook  \n\n帳號建立見 [建立管理員](../getting-started.md#creating-an-administrator)。\n",
+  "content": "---\nsidebar_position: 3\ntitle: 角色與入口\ndescription: 大 B 營運、小 b 採購組織，以及三端產品入口。\n---\n\n# 角色與入口\n\n## 業務角色\n\n| 角色 | 含義 | 主入口 |\n| --- | --- | --- |\n| **大 B（平台）** | Mobii 營運：目錄、價格、競價活動、審核、履約、權限 | Admin |\n| **小 b（採購組織）** | 客戶組織：商城、詢價、競價回執、訂單、成員 | Storefront |\n| **Admin 內職責角色** | 銷售 / 財務 / 售後等收窄權限 | Admin（角色） |\n\n目前為 **單一 Admin + 角色模型 A**。二期可 B-lite 拆第二管理前端，仍共用一套 API / 資料庫。\n\n## 產品入口\n\n1. **Admin** — 權限後台；命令面板；模組開關  \n2. **Storefront** — SSR 商城；帳戶中心；競價中心  \n3. **API** — REST + OpenAPI；API Key；Webhook  \n\n帳號建立見 [建立管理員](/getting-started#creating-an-administrator)。\n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-04T06:51:37.798Z"
+    "updatedAt": "2026-12-05T00:58:34.904Z"
   }
 }

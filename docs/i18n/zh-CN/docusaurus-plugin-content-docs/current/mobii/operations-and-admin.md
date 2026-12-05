@@ -10,7 +10,7 @@ description: 账号、模块、文档 URL 与生产主机。
 
 生产 Admin：https://admin.mobiib2b.com  
 
-无账号时请联系平台管理员；有主机权限时可用 CLI 创建，见 [创建管理员](../getting-started.md#creating-an-administrator)。登录页页脚指向 **本站** `/doc/`，不再指向开源 Endora 文档域名。
+无账号时请联系平台管理员；有主机权限时可用 CLI 创建，见 [创建管理员](/getting-started#creating-an-administrator)。登录页页脚指向 **本站** `/doc/`，不再指向开源 Endora 文档域名。
 
 ## 模块开关
 

@@ -1,10 +1,10 @@
 {
   "sourcePath": "docs/docs/mobii/operations-and-admin.md",
-  "sourceHash": "700c9d7b49455f17594e6e8c616f1cf3edd5c687992fd3b0f54de0485904c96a",
+  "sourceHash": "4486895c232533b7815fe5b6e3b8b1b3ca3cb306cab93cab6ce470a3270aef66",
   "locale": "zh-CN",
-  "content": "---\nsidebar_position: 6\ntitle: 运维与 Admin\ndescription: 账号、模块、文档 URL 与生产主机。\n---\n\n# 运维与 Admin\n\n## 登录\n\n生产 Admin：https://admin.mobiib2b.com  \n\n无账号时请联系平台管理员；有主机权限时可用 CLI 创建，见 [创建管理员](../getting-started.md#creating-an-administrator)。登录页页脚指向 **本站** `/doc/`，不再指向开源 Endora 文档域名。\n\n## 模块开关\n\nAdmin → 平台模块中关闭暂不使用的能力。关闭可逆、不删数据。\n\n## 文档发布\n\n1. `pnpm --filter docs run build`  \n2. 将静态产物发布到 VPS 文档目录  \n3. 主机 nginx 在 `admin.mobiib2b.com` 上用 **`location /doc/`** 提供该目录，且须排在 SPA `location /` 之前（见 `deploy/nginx.example.conf`）\n\n## 语系\n\n- 产品 Admin UI：en / zh-CN / zh-TW / pl  \n- 本手册切换：en / zh-CN / zh-TW  \n",
+  "content": "---\nsidebar_position: 6\ntitle: 运维与 Admin\ndescription: 账号、模块、文档 URL 与生产主机。\n---\n\n# 运维与 Admin\n\n## 登录\n\n生产 Admin：https://admin.mobiib2b.com  \n\n无账号时请联系平台管理员；有主机权限时可用 CLI 创建，见 [创建管理员](/getting-started#creating-an-administrator)。登录页页脚指向 **本站** `/doc/`，不再指向开源 Endora 文档域名。\n\n## 模块开关\n\nAdmin → 平台模块中关闭暂不使用的能力。关闭可逆、不删数据。\n\n## 文档发布\n\n1. `pnpm --filter docs run build`  \n2. 将静态产物发布到 VPS 文档目录  \n3. 主机 nginx 在 `admin.mobiib2b.com` 上用 **`location /doc/`** 提供该目录，且须排在 SPA `location /` 之前（见 `deploy/nginx.example.conf`）\n\n## 语系\n\n- 产品 Admin UI：en / zh-CN / zh-TW / pl  \n- 本手册切换：en / zh-CN / zh-TW  \n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-04T06:51:37.796Z"
+    "updatedAt": "2026-12-05T00:58:34.903Z"
   }
 }

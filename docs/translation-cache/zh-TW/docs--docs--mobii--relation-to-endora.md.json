@@ -5,6 +5,6 @@
   "content": "---\nsidebar_position: 7\ntitle: 與 Endora 的關係\ndescription: Mobii 繼承什麼、客製什麼。\n---\n\n# 與 Endora 的關係\n\nMobii 競價批採平台 **by Endora**：重用開源核心與模組，疊加營運產品語意。\n\n## 繼承\n\n模組化後端、Command Bus、租戶、Admin kit/shell、Storefront SSR、契約與 Speckit / AGENTS 工作流。\n\n## Mobii 客製\n\n`*.mobiib2b.com` 品牌與生產網域；文件掛在 `admin.mobiib2b.com/doc/`；競價批採作為主成交敘事；本側欄「Mobii Bidding Platform」專區。\n\n開源文件歷史地址：https://docs.commerce.endora.software/ — Admin 帳號說明不得再深鏈到該網域。\n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-04T06:51:37.797Z"
+    "updatedAt": "2026-12-05T00:58:34.904Z"
   }
 }

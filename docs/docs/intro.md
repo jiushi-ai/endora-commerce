@@ -8,7 +8,7 @@ slug: /
 :::info Mobii_Bidding_Platform_by_Endora
 This documentation site is published for **Mobii Bidding Platform** at
 [https://admin.mobiib2b.com/doc/](https://admin.mobiib2b.com/doc/). Start with the sidebar section
-**[Mobii Bidding Platform](./mobii/overview.md)** for product architecture, roles, bidding
+**[Mobii Bidding Platform](/mobii/overview)** for product architecture, roles, bidding
 procurement and operator guides. Language switcher: **English / 简体中文 / 繁體中文**.
 :::
 
@@ -20,7 +20,7 @@ ERP / PIM / WMS / CRM integrations.
 
 ## Start here
 
-1. [Mobii platform overview](./mobii/overview.md) — product positioning for this deployment.
+1. [Mobii platform overview](/mobii/overview) — product positioning for this deployment.
 2. [Getting started](./getting-started.md) — one command installs an instance on your machine: an
    API, an admin panel and a storefront. What it asks, what you get and where to sign in.
 3. [Standing the components up separately](./getting-started.md#one-component-per-machine) — the

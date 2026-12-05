@@ -425,7 +425,7 @@ for an e-mail that already exists resets that account's password, name and role,
 a lost password is recovered. If you have no shell on the machine the platform runs on, ask whoever
 operates it to create the account for you.
 
-See also: [Mobii — Operations & Admin](./mobii/operations-and-admin.md).
+See also: [Mobii — Operations & Admin](/mobii/operations-and-admin).
 
 ## The storefront
 

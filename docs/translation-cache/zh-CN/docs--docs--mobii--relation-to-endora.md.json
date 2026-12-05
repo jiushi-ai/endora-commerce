@@ -5,6 +5,6 @@
   "content": "---\nsidebar_position: 7\ntitle: 与 Endora 的关系\ndescription: Mobii 继承什么、定制什么。\n---\n\n# 与 Endora 的关系\n\nMobii 竞价批采平台 **by Endora**：复用开源内核与模块，叠加运营产品语义。\n\n## 继承\n\n模块化后端、Command Bus、租户、Admin kit/shell、Storefront SSR、契约与 Speckit / AGENTS 工作流。\n\n## Mobii 定制\n\n`*.mobiib2b.com` 品牌与生产域名；文档挂在 `admin.mobiib2b.com/doc/`；竞价批采作为主成交叙事；本侧栏「Mobii Bidding Platform」专区。\n\n开源文档历史地址：https://docs.commerce.endora.software/ — Admin 账号帮助不得再深链到该域名。\n",
   "meta": {
     "provider": "manual",
-    "updatedAt": "2026-12-04T06:51:37.797Z"
+    "updatedAt": "2026-12-05T00:58:34.904Z"
   }
 }
