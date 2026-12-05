@@ -1327,3 +1327,12 @@ feat-26-12-03 22:51:47 [77.1~77.6]：Admin 手册改挂 /doc/ 并新增 Mobii �
 
 汇总：生产 /doc/ 侧栏只展示 Mobii 竞价批采指南；overview 为站点根 slug；切换 zh-CN/zh-TW 不再混入 Endora 模块树英/波文案；对外文案与 footer 去 Endora。本地 build 已生成 docs/build（en/zh-CN/zh-TW）。需人工 Windows scp 发布到 ECS current。
 feat-26-12-04 17:58:16 [78.1~78.3]：Docs 侧栏仅 Mobii 并去除 Endora 生产品牌文案
+
+### 79. Docs 顶栏 Mobii logo + zh 搜索 chrome 去波兰语
+
+- [x] 79.1 手册 logo/favicon 换为 Admin 同款 mobii.png（docs/static/img/logo.png、favicon.png；config 指向 PNG；移除旧 Endora SVG）
+- [x] 79.2 zh-CN/zh-TW code.json SearchBar/SearchPage/语言下拉由 pl 残留改为中文
+- [x] 79.3 check:docs-translations 0 findings；pnpm --filter docs run build 通过
+
+汇总：生产手册顶栏使用 Mobii brand；繁中/简中搜索占位分别为「搜尋」「搜索」，不再出现 Szukaj。需再发布 docs/build 到 ECS current。
+feat-26-12-04 18:28:39 [79.1~79.3]：Docs 换 Mobii logo 并修复 zh 搜索框波兰语占位

@@ -26,7 +26,7 @@ const codeTheme = {
 const config = {
   title: 'Mobii Bidding Platform',
   tagline: 'Operator documentation for Mobii Bidding Platform (竞价批采)',
-  favicon: 'img/favicon.svg',
+  favicon: 'img/favicon.png',
 
   // Published under the Admin host path `/doc/`.
   // `url` + `baseUrl` must match production: https://admin.mobiib2b.com/doc/
@@ -115,14 +115,14 @@ const config = {
     ({
       navbar: {
         title: 'Mobii Docs',
-        // The mark is drawn on its own white tile, as on commerce.endora.software, where it
-        // sits on the ink bar. The navbar is that same ink bar in both colour modes
-        // (`style: 'dark'` plus `src/css/custom.css`), so one file serves both and no
-        // `srcDark` variant is needed. `alt` is deliberately absent: with a navbar title
-        // beside it the theme renders `alt=""`, which keeps a screen reader from announcing
-        // the product name twice in one link — and declares no `logo.alt` message to translate.
+        // Same mark as Admin sidebar (`admin/public/brand/mobii.png`). The navbar is an
+        // ink bar in both colour modes (`style: 'dark'` plus `src/css/custom.css`), so one
+        // file serves both and no `srcDark` variant is needed. `alt` is deliberately
+        // absent: with a navbar title beside it the theme renders `alt=""`, which keeps a
+        // screen reader from announcing the product name twice in one link — and declares
+        // no `logo.alt` message to translate.
         logo: {
-          src: 'img/logo.svg',
+          src: 'img/logo.png',
           width: 32,
           height: 32,
         },

@@ -1,45 +1,46 @@
 {
   "theme.navbar.mobileLanguageDropdown.label": {
-    "message": "Język"
+    "message": "語言",
+    "description": "The label for the mobile language switcher dropdown"
   },
   "theme.SearchBar.label": {
-    "message": "Szukaj",
+    "message": "搜尋",
     "description": "The ARIA label and placeholder of the search input"
   },
   "theme.SearchBar.noResultsText": {
-    "message": "Brak wyników",
+    "message": "無結果",
     "description": "The empty state of the search dropdown"
   },
   "theme.SearchBar.seeAll": {
-    "message": "Wyświetl wszystkie wyniki",
+    "message": "查看全部結果",
     "description": "The link to the search page from the search dropdown"
   },
   "theme.SearchBar.searchInContext": {
-    "message": "Wyświetl wszystkie wyniki w sekcji „{context}”",
+    "message": "在「{context}」中查看全部結果",
     "description": "The link to the search page, scoped to the current context"
   },
   "theme.SearchBar.seeAllOutsideContext": {
-    "message": "Wyświetl wszystkie wyniki poza sekcją „{context}”",
+    "message": "查看「{context}」以外的全部結果",
     "description": "The link to the search page, outside the current context"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "Wyszukaj w dokumentacji",
+    "message": "在文件中搜尋",
     "description": "The search page title for an empty query"
   },
   "theme.SearchPage.existingResultsTitle": {
-    "message": "Wyniki wyszukiwania dla \"{query}\"",
+    "message": "「{query}」的搜尋結果",
     "description": "The search page title for a non-empty query"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "Nie znaleziono żadnych dokumentów",
+    "message": "未找到任何文件",
     "description": "The empty state of the search page"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "Jeden dokument znaleziony|{count} dokumenty znalezione|{count} dokumentów znalezionych",
+    "message": "找到 {count} 篇文件",
     "description": "Pluralized result count on the search page"
   },
   "theme.SearchPage.searchContext.everywhere": {
-    "message": "Wszędzie",
+    "message": "全部",
     "description": "The label of the unscoped search context"
   }
 }
